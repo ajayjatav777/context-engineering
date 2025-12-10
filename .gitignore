@@ -1,0 +1,7 @@
+.env
+venv/
+.venv/
+__pycache__/
+game_sessions/
+.idea/
+.pytest_cache/
