@@ -4,11 +4,11 @@ from dotenv import load_dotenv
 load_dotenv()
 
 print("Checking OpenAI API configuration...")
-api_key = os.getenv('OPENAI_API_KEY')
+api_key = os.getenv('GROQ_API_KEY')
 print(f"OPENAI_API_KEY: {'Set' if api_key else 'NOT SET'}")
 
 if not api_key:
-    print("\nERROR: OPENAI_API_KEY not found!")
+    print("\nERROR: GROQ_API_KEY not found!")
     
     exit(1)
 else:
